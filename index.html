@@ -28,6 +28,37 @@
             overflow: hidden;
         }
 
+        .subscribe-container {
+            background: #f8f9fa;
+            padding: 15px 0;
+            text-align: center;
+            border-bottom: 1px solid #eaeaea;
+        }
+
+        .subscribe-btn {
+            background: linear-gradient(135deg, #3498db, #2980b9);
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            font-size: 16px;
+            border-radius: 30px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 6px rgba(50, 50, 93, 0.11), 0 1px 3px rgba(0, 0, 0, 0.08);
+            font-weight: 600;
+            letter-spacing: 0.5px;
+        }
+
+        .subscribe-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 7px 14px rgba(50, 50, 93, 0.1), 0 3px 6px rgba(0, 0, 0, 0.08);
+            background: linear-gradient(135deg, #2980b9, #3498db);
+        }
+
+        .subscribe-btn:active {
+            transform: translateY(1px);
+        }
+
         header {
             background: linear-gradient(135deg, #2c3e50, #3498db);
             color: white;
@@ -165,6 +196,9 @@
 
 <body>
     <div class="container">
+        <div class="subscribe-container">
+            <button class="subscribe-btn">Подписаться на новости</button>
+        </div>
         <header>
             <div class="profile-img">ВС</div>
             <h1>Скорняков Василий</h1>
